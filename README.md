@@ -32,7 +32,6 @@ The application provides a common menu to select and execute individual modules.
 
 <img width="1230" height="1278" alt="image" src="https://github.com/user-attachments/assets/8edb00f1-87a4-463a-9bf5-bcfe029b263f" />
 
-
 ## Technologies Used
 
 - **Programming Language:** C
